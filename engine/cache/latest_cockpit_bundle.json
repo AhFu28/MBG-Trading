@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T01:45:20.407561+00:00",
+  "last_updated": "2026-12-07T03:45:16.197176+00:00",
   "data_sources": {
     "macro": "unknown"
   },
@@ -52044,23 +52044,23 @@
     "matrix": [
       [
         1.0,
-        0.128,
-        -0.21
+        0.126,
+        -0.189
       ],
       [
-        0.128,
+        0.126,
         1.0,
-        -0.114
+        -0.117
       ],
       [
-        -0.21,
-        -0.114,
+        -0.189,
+        -0.117,
         1.0
       ]
     ],
     "data_source": "live",
     "sample_size": 20,
-    "last_updated": "2026-12-07T01:45:20.390286"
+    "last_updated": "2026-12-07T03:45:16.175825"
   },
   "whale_intelligence": {
     "crypto_whales": [
@@ -54126,7 +54126,7 @@
         "take_profit_1": 373.54,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.817692+00:00"
+        "updated_at": "2026-12-07T03:45:15.991314+00:00"
       },
       {
         "ticker": "NVDA",
@@ -54152,7 +54152,7 @@
         "take_profit_1": 149.91,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.818697+00:00"
+        "updated_at": "2026-12-07T03:45:15.992413+00:00"
       },
       {
         "ticker": "MSFT",
@@ -54178,7 +54178,7 @@
         "take_profit_1": 486.0,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.819634+00:00"
+        "updated_at": "2026-12-07T03:45:15.993464+00:00"
       },
       {
         "ticker": "META",
@@ -54204,7 +54204,7 @@
         "take_profit_1": 675.76,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.820548+00:00"
+        "updated_at": "2026-12-07T03:45:15.994480+00:00"
       },
       {
         "ticker": "GOOGL",
@@ -54230,7 +54230,7 @@
         "take_profit_1": 308.22,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.821387+00:00"
+        "updated_at": "2026-12-07T03:45:15.995459+00:00"
       },
       {
         "ticker": "AMD",
@@ -54256,7 +54256,7 @@
         "take_profit_1": 487.23,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.822252+00:00"
+        "updated_at": "2026-12-07T03:45:15.996493+00:00"
       },
       {
         "ticker": "AVGO",
@@ -54282,7 +54282,7 @@
         "take_profit_1": 342.55,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.823124+00:00"
+        "updated_at": "2026-12-07T03:45:15.997480+00:00"
       },
       {
         "ticker": "CRM",
@@ -54308,7 +54308,7 @@
         "take_profit_1": 194.65,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.824006+00:00"
+        "updated_at": "2026-12-07T03:45:15.998494+00:00"
       },
       {
         "ticker": "PLTR",
@@ -54334,7 +54334,7 @@
         "take_profit_1": 192.15,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.824940+00:00"
+        "updated_at": "2026-12-07T03:45:15.999462+00:00"
       },
       {
         "ticker": "SMCI",
@@ -54360,7 +54360,7 @@
         "take_profit_1": 26.49,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.825874+00:00"
+        "updated_at": "2026-12-07T03:45:16.000467+00:00"
       },
       {
         "ticker": "AMZN",
@@ -54386,7 +54386,7 @@
         "take_profit_1": 274.88,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.826767+00:00"
+        "updated_at": "2026-12-07T03:45:16.001418+00:00"
       },
       {
         "ticker": "TSLA",
@@ -54412,7 +54412,7 @@
         "take_profit_1": 443.5,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.827639+00:00"
+        "updated_at": "2026-12-07T03:45:16.002367+00:00"
       },
       {
         "ticker": "NFLX",
@@ -54438,7 +54438,7 @@
         "take_profit_1": 62.62,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.828478+00:00"
+        "updated_at": "2026-12-07T03:45:16.003317+00:00"
       },
       {
         "ticker": "COIN",
@@ -54464,7 +54464,7 @@
         "take_profit_1": 98.63,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.829288+00:00"
+        "updated_at": "2026-12-07T03:45:16.004281+00:00"
       },
       {
         "ticker": "SOFI",
@@ -54490,7 +54490,7 @@
         "take_profit_1": 13.98,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.830124+00:00"
+        "updated_at": "2026-12-07T03:45:16.005232+00:00"
       },
       {
         "ticker": "JPM",
@@ -54516,7 +54516,7 @@
         "take_profit_1": 343.28,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.831022+00:00"
+        "updated_at": "2026-12-07T03:45:16.006179+00:00"
       },
       {
         "ticker": "GS",
@@ -54542,7 +54542,7 @@
         "take_profit_1": 885.06,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.831911+00:00"
+        "updated_at": "2026-12-07T03:45:16.007153+00:00"
       },
       {
         "ticker": "V",
@@ -54568,7 +54568,7 @@
         "take_profit_1": 465.45,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.832800+00:00"
+        "updated_at": "2026-12-07T03:45:16.008143+00:00"
       },
       {
         "ticker": "MA",
@@ -54594,7 +54594,7 @@
         "take_profit_1": 721.5,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.833640+00:00"
+        "updated_at": "2026-12-07T03:45:16.009160+00:00"
       },
       {
         "ticker": "UNH",
@@ -54620,7 +54620,7 @@
         "take_profit_1": 391.13,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.834490+00:00"
+        "updated_at": "2026-12-07T03:45:16.010122+00:00"
       },
       {
         "ticker": "JNJ",
@@ -54646,7 +54646,7 @@
         "take_profit_1": 289.75,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.835288+00:00"
+        "updated_at": "2026-12-07T03:45:16.011061+00:00"
       },
       {
         "ticker": "PFE",
@@ -54672,7 +54672,7 @@
         "take_profit_1": 31.17,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.836116+00:00"
+        "updated_at": "2026-12-07T03:45:16.012027+00:00"
       },
       {
         "ticker": "LLY",
@@ -54698,7 +54698,7 @@
         "take_profit_1": 1538.0,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.836962+00:00"
+        "updated_at": "2026-12-07T03:45:16.012984+00:00"
       },
       {
         "ticker": "XOM",
@@ -54724,7 +54724,7 @@
         "take_profit_1": 175.28,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.837799+00:00"
+        "updated_at": "2026-12-07T03:45:16.013939+00:00"
       },
       {
         "ticker": "CVX",
@@ -54750,7 +54750,7 @@
         "take_profit_1": 229.29,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.838620+00:00"
+        "updated_at": "2026-12-07T03:45:16.014886+00:00"
       },
       {
         "ticker": "BA",
@@ -54776,7 +54776,7 @@
         "take_profit_1": 183.05,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.839429+00:00"
+        "updated_at": "2026-12-07T03:45:16.015835+00:00"
       },
       {
         "ticker": "GE",
@@ -54802,7 +54802,7 @@
         "take_profit_1": 363.77,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.840258+00:00"
+        "updated_at": "2026-12-07T03:45:16.016786+00:00"
       },
       {
         "ticker": "CAT",
@@ -54828,7 +54828,7 @@
         "take_profit_1": 633.36,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.841153+00:00"
+        "updated_at": "2026-12-07T03:45:16.017772+00:00"
       },
       {
         "ticker": "MU",
@@ -54854,7 +54854,7 @@
         "take_profit_1": 785.25,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.841978+00:00"
+        "updated_at": "2026-12-07T03:45:16.018712+00:00"
       },
       {
         "ticker": "INTC",
@@ -54880,7 +54880,7 @@
         "take_profit_1": 63.19,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.842840+00:00"
+        "updated_at": "2026-12-07T03:45:16.019658+00:00"
       },
       {
         "ticker": "ARM",
@@ -54906,7 +54906,7 @@
         "take_profit_1": 174.3,
         "risk_reward_ratio": 2.0,
         "data_source": "yfinance_live",
-        "updated_at": "2026-12-06T03:26:14.843676+00:00"
+        "updated_at": "2026-12-07T03:45:16.020592+00:00"
       }
     ],
     "earnings_calendar": [],
@@ -54921,7 +54921,7 @@
     },
     "history_dfs": {
       "AAPL": "Price             Open        High         Low       Close    Volume\nDate                                                                \n2026-09-08  316.859256  320.456529  314.660914  315.979919  35477100\n2026-09-09  315.250466  318.907691  309.664714  315.100586  65640000\n2026-09-10  316.429575  326.491906  316.269693  326.322052  70011900\n2026-09-11  327.201383  335.964713  326.052232  332.017700  50716900\n2026-09-14  334.535811  335.245263  331.088418  332.827087  39269100\n...                ...         ...         ...         ...       ...\n2026-11-30  359.049988  359.440002  352.109985  354.000000  62214900\n2026-12-01  350.989990  351.720001  348.450012  351.190002  38480700\n2026-12-02  352.070007  352.309998  349.459991  350.950012  30797300\n2026-12-03  349.489990  349.489990  343.720001  346.850006  33543900\n2026-12-04  349.760010  350.920013  344.269989  345.869995  34364000\n\n[63 rows x 5 columns]",
-      "NVDA": "Price             Open        High         Low       Close     Volume\nDate                                                                 \n2026-09-08  232.477882  233.076261  224.240286  225.117889  122965600\n2026-09-09  224.669111  225.566665  222.854055  223.063477   82955500\n2026-09-10  220.178086  220.637359  216.853398  218.011551  105768000\n2026-09-11  220.886970  221.645752  217.801890  217.941666   89060100\n2026-09-14  210.902919  212.430477  208.596593  210.623367  132267200\n...                ...         ...         ...         ...        ...\n2026-11-30  147.084929  153.225110  146.645629  152.306580  282858200\n2026-12-01  156.789403  159.724714  155.321763  156.419998  233019800\n2026-12-02  153.100006  153.429993  149.220001  151.720001  206435700\n2026-12-03  146.169998  152.330002  146.100006  150.570007  265504100\n2026-12-04  140.050003  141.179993  136.509995  138.809998  341870600\n\n[63 rows x 5 columns]",
+      "NVDA": "Price             Open        High         Low       Close     Volume\nDate                                                                 \n2026-09-08  232.477898  233.076277  224.240301  225.117905  122965600\n2026-09-09  224.669111  225.566665  222.854055  223.063477   82955500\n2026-09-10  220.178086  220.637359  216.853398  218.011551  105768000\n2026-09-11  220.886970  221.645752  217.801890  217.941666   89060100\n2026-09-14  210.902919  212.430477  208.596593  210.623367  132267200\n...                ...         ...         ...         ...        ...\n2026-11-30  147.084929  153.225110  146.645629  152.306580  282858200\n2026-12-01  156.789403  159.724714  155.321763  156.419998  233019800\n2026-12-02  153.100006  153.429993  149.220001  151.720001  206435700\n2026-12-03  146.169998  152.330002  146.100006  150.570007  265504100\n2026-12-04  140.050003  141.179993  136.509995  138.809998  341870600\n\n[63 rows x 5 columns]",
       "MSFT": "Price             Open        High         Low       Close    Volume\nDate                                                                \n2026-09-08  492.059460  494.235250  489.204958  492.997650  18882300\n2026-09-09  492.119363  493.436825  488.855648  490.702087  12889600\n2026-09-10  487.378518  493.566546  485.062984  491.490570  16038800\n2026-09-11  494.694358  498.007965  491.630270  494.674408  14510500\n2026-09-14  496.101640  508.966802  494.384955  504.435547  23091900\n...                ...         ...         ...         ...       ...\n2026-11-30  494.000000  495.899994  485.790009  487.200012  40284300\n2026-12-01  484.299988  484.799988  471.959991  475.459991  34237000\n2026-12-02  475.950012  478.220001  468.070007  476.540009  22974200\n2026-12-03  470.309998  470.309998  465.510010  467.109985  20402300\n2026-12-04  457.950012  459.160004  446.130005  450.000000  28161900\n\n[63 rows x 5 columns]",
       "META": "Price             Open        High         Low       Close    Volume\nDate                                                                \n2026-09-08  615.724105  624.307297  609.259175  612.996216  18909700\n2026-09-09  648.128494  657.341194  638.056426  653.174500  35900700\n2026-09-10  653.194547  662.976805  641.633663  643.871887  21531900\n2026-09-11  652.994702  663.716222  645.690469  647.519043  16925000\n2026-09-14  657.311303  668.072769  648.708045  665.075134  19332300\n...                ...         ...         ...         ...       ...\n2026-11-30  630.830017  641.849976  621.799988  633.469971  19381400\n2026-12-01  633.849976  652.549988  631.789978  647.969971  14918200\n2026-12-02  651.239990  655.750000  637.710022  646.299988  12072300\n2026-12-03  636.369995  636.969971  625.000000  627.510010  10509200\n2026-12-04  631.169983  651.289978  622.450012  625.700012  13591400\n\n[63 rows x 5 columns]",
       "GOOGL": "Price            Close        High         Low        Open    Volume\nDate                                                                \n2026-09-08  338.359985  339.679993  333.220001  335.420013  22915800\n2026-09-09  330.649994  331.850006  327.899994  331.649994  33151600\n2026-09-10  332.600006  333.230011  327.739990  328.230011  23557600\n2026-09-11  338.500000  342.980011  335.029999  335.029999  24708300\n2026-09-14  349.390015  349.910004  342.140015  343.119995  35905400\n...                ...         ...         ...         ...       ...\n2026-11-30  295.160004  296.000000  278.299988  278.459991  70487000\n2026-12-01  299.980011  301.679993  294.549988  295.290009  41877600\n2026-12-02  291.630005  299.940002  290.799988  298.420013  35797300\n2026-12-03  291.709991  292.149994  288.769989  289.910004  27739300\n2026-12-04  285.390015  294.420013  283.339996  289.529999  28694100\n\n[63 rows x 5 columns]",
@@ -54952,7 +54952,7 @@
       "INTC": "Price             Open        High         Low       Close     Volume\nDate                                                                 \n2026-09-08  100.800003  106.089996  100.349998  104.470001  140269300\n2026-09-09  102.699997  106.690002  102.699997  106.239998   96891400\n2026-09-10  102.449997  103.230003   99.339996  100.320000   96887100\n2026-09-11  102.470001  104.900002  101.070000  102.940002   86990400\n2026-09-14   95.820000   98.860001   94.519997   97.190002   96459700\n...                ...         ...         ...         ...        ...\n2026-11-30   58.099998   59.570000   57.520000   59.200001  126190800\n2026-12-01   60.020000   63.090000   59.639999   62.540001  103152000\n2026-12-02   60.820000   61.740002   58.820000   60.500000   92942800\n2026-12-03   60.910000   63.919998   60.860001   63.060001  101198600\n2026-12-04   59.840000   60.189999   57.680000   58.509998  109880400\n\n[63 rows x 5 columns]",
       "ARM": "Price             Open        High         Low       Close   Volume\nDate                                                               \n2026-09-08  261.500000  267.970001  254.639999  261.529999  5102400\n2026-09-09  262.274994  274.799988  261.489990  264.230011  3320200\n2026-09-10  253.000000  257.920013  251.289993  254.179993  3724000\n2026-09-11  257.700012  267.769989  253.059998  264.790009  4265800\n2026-09-14  242.380005  249.250000  238.031998  239.009995  6490500\n...                ...         ...         ...         ...      ...\n2026-11-30  176.009995  178.119995  168.339996  171.320007  5342100\n2026-12-01  176.664993  181.990005  172.643005  179.479996  5222800\n2026-12-02  173.240005  179.520004  172.960007  173.820007  4264100\n2026-12-03  174.619995  185.869995  174.110001  179.630005  8224300\n2026-12-04  164.770004  165.360001  159.619995  161.389999  8618600\n\n[63 rows x 5 columns]"
     },
-    "updated_at": "2026-12-06T03:26:14.843696+00:00"
+    "updated_at": "2026-12-07T03:45:16.020610+00:00"
   },
   "arena_state": {
     "agents": [
@@ -54971,9 +54971,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 53.1,
-        "totalTrades": 32,
-        "totalRoiPct": 0,
+        "winRate": 51.5,
+        "totalTrades": 609,
+        "totalRoiPct": 21.76,
         "activePositionsCount": 3
       },
       {
@@ -54992,8 +54992,8 @@
           "trailingTightness": 1.0
         },
         "winRate": 57.1,
-        "totalTrades": 28,
-        "totalRoiPct": 0,
+        "totalTrades": 849,
+        "totalRoiPct": 0.2,
         "activePositionsCount": 3
       },
       {
@@ -55012,8 +55012,8 @@
           "trailingTightness": 1.0
         },
         "winRate": 76.5,
-        "totalTrades": 17,
-        "totalRoiPct": 0,
+        "totalTrades": 365,
+        "totalRoiPct": 42.98,
         "activePositionsCount": 3
       },
       {
@@ -55032,8 +55032,8 @@
           "trailingTightness": 1.0
         },
         "winRate": 50.0,
-        "totalTrades": 32,
-        "totalRoiPct": 0,
+        "totalTrades": 899,
+        "totalRoiPct": 19.01,
         "activePositionsCount": 3
       },
       {
@@ -55051,9 +55051,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 47.4,
-        "totalTrades": 19,
-        "totalRoiPct": 0,
+        "winRate": 45.0,
+        "totalTrades": 394,
+        "totalRoiPct": -0.05,
         "activePositionsCount": 3
       },
       {
@@ -55072,8 +55072,8 @@
           "trailingTightness": 1.0
         },
         "winRate": 57.1,
-        "totalTrades": 21,
-        "totalRoiPct": 0,
+        "totalTrades": 454,
+        "totalRoiPct": 49.23,
         "activePositionsCount": 3
       },
       {
@@ -55091,9 +55091,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 44.8,
-        "totalTrades": 29,
-        "totalRoiPct": 0,
+        "winRate": 43.3,
+        "totalTrades": 852,
+        "totalRoiPct": 84.6,
         "activePositionsCount": 3
       },
       {
@@ -55111,9 +55111,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 39.3,
-        "totalTrades": 28,
-        "totalRoiPct": 0,
+        "winRate": 41.4,
+        "totalTrades": 834,
+        "totalRoiPct": 1.33,
         "activePositionsCount": 3
       },
       {
@@ -55131,9 +55131,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 63.0,
-        "totalTrades": 27,
-        "totalRoiPct": 0,
+        "winRate": 60.7,
+        "totalTrades": 792,
+        "totalRoiPct": 104.21,
         "activePositionsCount": 3
       },
       {
@@ -55151,9 +55151,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 50.0,
-        "totalTrades": 18,
-        "totalRoiPct": 0,
+        "winRate": 43.5,
+        "totalTrades": 392,
+        "totalRoiPct": 28.44,
         "activePositionsCount": 3
       },
       {
@@ -55172,8 +55172,8 @@
           "trailingTightness": 1.0
         },
         "winRate": 67.9,
-        "totalTrades": 28,
-        "totalRoiPct": 0,
+        "totalTrades": 740,
+        "totalRoiPct": -5.79,
         "activePositionsCount": 3
       },
       {
@@ -55191,9 +55191,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 43.8,
-        "totalTrades": 32,
-        "totalRoiPct": 0,
+        "winRate": 45.5,
+        "totalTrades": 810,
+        "totalRoiPct": 32.91,
         "activePositionsCount": 3
       },
       {
@@ -55211,9 +55211,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 61.1,
-        "totalTrades": 18,
-        "totalRoiPct": 0,
+        "winRate": 65.0,
+        "totalTrades": 367,
+        "totalRoiPct": -6.89,
         "activePositionsCount": 3
       },
       {
@@ -55231,9 +55231,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 42.9,
-        "totalTrades": 21,
-        "totalRoiPct": 0,
+        "winRate": 45.5,
+        "totalTrades": 427,
+        "totalRoiPct": 108.21,
         "activePositionsCount": 3
       },
       {
@@ -55251,9 +55251,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 69.6,
-        "totalTrades": 23,
-        "totalRoiPct": 0,
+        "winRate": 70.8,
+        "totalTrades": 713,
+        "totalRoiPct": 36.14,
         "activePositionsCount": 3
       },
       {
@@ -55271,9 +55271,9 @@
           "confidenceBoost": 0,
           "trailingTightness": 1.0
         },
-        "winRate": 44.4,
-        "totalTrades": 27,
-        "totalRoiPct": 0,
+        "winRate": 46.4,
+        "totalTrades": 789,
+        "totalRoiPct": 23.08,
         "activePositionsCount": 3
       }
     ],
@@ -55285,11 +55285,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 4.33e-06,
-        "currentPrice": 3.511e-06,
+        "currentPrice": 3.54e-06,
         "slPrice": 0.0,
         "tp1Price": 0.0,
         "tp2Price": 0.0,
-        "roiPct": -18.91,
+        "roiPct": -18.24,
         "trailingStopActive": false,
         "openedAt": "2026-10-06T05:26:08.338734+00:00",
         "rationale": "STEAM [SMC-Tight]: Deep discount zone (22%) pada PEPEUSDT."
@@ -55301,11 +55301,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 4.33e-06,
-        "currentPrice": 3.511e-06,
+        "currentPrice": 3.54e-06,
         "slPrice": 0.0,
         "tp1Price": 0.0,
         "tp2Price": 0.0,
-        "roiPct": 18.91,
+        "roiPct": 18.24,
         "trailingStopActive": true,
         "openedAt": "2026-10-06T05:26:08.338925+00:00",
         "rationale": "STORM [Donchian-Fast]: Early breakout (22%) pada PEPEUSDT."
@@ -55317,11 +55317,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 4.33e-06,
-        "currentPrice": 3.511e-06,
+        "currentPrice": 3.54e-06,
         "slPrice": 0.0,
         "tp1Price": 0.0,
         "tp2Price": 0.0,
-        "roiPct": -18.91,
+        "roiPct": -18.24,
         "trailingStopActive": false,
         "openedAt": "2026-10-06T05:26:08.339768+00:00",
         "rationale": "SANDSTORM [Fade Break]: False-breakout fade pada PEPEUSDT."
@@ -55333,11 +55333,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 4.33e-06,
-        "currentPrice": 3.511e-06,
+        "currentPrice": 3.54e-06,
         "slPrice": 0.0,
         "tp1Price": 0.0,
         "tp2Price": 0.0,
-        "roiPct": 18.91,
+        "roiPct": 18.24,
         "trailingStopActive": true,
         "openedAt": "2026-10-06T05:26:08.340228+00:00",
         "rationale": "CYCLONE [Asym Reversal]: Reversal eruption pada PEPEUSDT."
@@ -55349,11 +55349,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 1450.62,
-        "currentPrice": 1432.45,
+        "currentPrice": 1430.24,
         "slPrice": 1440.77,
         "tp1Price": 1407.1,
         "tp2Price": 1378.09,
-        "roiPct": 1.25,
+        "roiPct": 1.4,
         "trailingStopActive": true,
         "openedAt": "2026-12-06T19:59:24.695364+00:00",
         "rationale": "SANDSTORM [Fade Break]: False-breakout fade pada ETHUSDT."
@@ -55365,11 +55365,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 1.074,
-        "currentPrice": 1.0527,
+        "currentPrice": 1.059,
         "slPrice": 1.0659,
         "tp1Price": 1.0418,
         "tp2Price": 1.0203,
-        "roiPct": 1.98,
+        "roiPct": 1.4,
         "trailingStopActive": true,
         "openedAt": "2026-12-06T20:00:24.740590+00:00",
         "rationale": "EARTH [Mean Reversion]: Statistical support bounce (+8.05%) pada RENDERUSDT."
@@ -55429,11 +55429,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 7.569,
-        "currentPrice": 7.516,
+        "currentPrice": 7.535,
         "slPrice": 7.4555,
         "tp1Price": 7.7961,
         "tp2Price": 7.9474,
-        "roiPct": -0.7,
+        "roiPct": -0.45,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T20:00:24.741706+00:00",
         "rationale": "GEOTHERMAL [Vol Expansion]: Burst (+4.75%) pada LINKUSDT."
@@ -55445,11 +55445,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 7.568,
-        "currentPrice": 7.516,
+        "currentPrice": 7.535,
         "slPrice": 7.4545,
         "tp1Price": 7.795,
         "tp2Price": 7.9464,
-        "roiPct": -0.69,
+        "roiPct": -0.44,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T20:01:24.694415+00:00",
         "rationale": "FIRE [Momentum]: Volatility surge (+4.83%) breakout pada LINKUSDT."
@@ -55461,11 +55461,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 7.568,
-        "currentPrice": 7.516,
+        "currentPrice": 7.535,
         "slPrice": 7.4545,
         "tp1Price": 7.795,
         "tp2Price": 7.9464,
-        "roiPct": -0.69,
+        "roiPct": -0.44,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T20:01:24.694751+00:00",
         "rationale": "LIGHTNING [Impulse]: Violent thrust (+4.83%) pada LINKUSDT."
@@ -55477,11 +55477,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 1.078,
-        "currentPrice": 1.0527,
+        "currentPrice": 1.059,
         "slPrice": 1.0687,
         "tp1Price": 1.0457,
         "tp2Price": 1.0241,
-        "roiPct": 2.35,
+        "roiPct": 1.76,
         "trailingStopActive": true,
         "openedAt": "2026-12-06T20:07:24.642831+00:00",
         "rationale": "WATER [SMC]: Liquidity sweep Premium (86%) pada RENDERUSDT."
@@ -55493,11 +55493,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 1.061,
-        "currentPrice": 1.0527,
+        "currentPrice": 1.059,
         "slPrice": 1.0451,
         "tp1Price": 1.0928,
         "tp2Price": 1.114,
-        "roiPct": -0.78,
+        "roiPct": -0.19,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T21:56:24.716536+00:00",
         "rationale": "CHAOS [Adaptive]: Dynamic sampling (+4.74%) pada RENDERUSDT."
@@ -55509,11 +55509,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 0.1286,
-        "currentPrice": 0.1277,
+        "currentPrice": 0.1283,
         "slPrice": 0.1267,
         "tp1Price": 0.1325,
         "tp2Price": 0.135,
-        "roiPct": -0.7,
+        "roiPct": -0.23,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T21:57:24.606621+00:00",
         "rationale": "LIGHTNING [Impulse]: Violent thrust (+5.32%) pada ADAUSDT."
@@ -55525,11 +55525,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 0.7731,
-        "currentPrice": 0.7662,
+        "currentPrice": 0.7687,
         "slPrice": 0.7615,
         "tp1Price": 0.7963,
         "tp2Price": 0.8118,
-        "roiPct": -0.89,
+        "roiPct": -0.57,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T21:57:24.606867+00:00",
         "rationale": "TEMPEST [Triple Confluence]: Aligned multi-factor pada XRPUSDT."
@@ -55557,11 +55557,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 1430.31,
-        "currentPrice": 1432.45,
+        "currentPrice": 1430.24,
         "slPrice": 1408.86,
         "tp1Price": 1473.22,
         "tp2Price": 1501.83,
-        "roiPct": 0.15,
+        "roiPct": -0.0,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:35:24.669964+00:00",
         "rationale": "AIR [Donchian]: Range breakout (77%) ekspansi tren pada ETHUSDT."
@@ -55573,11 +55573,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 0.7676,
-        "currentPrice": 0.7662,
+        "currentPrice": 0.7687,
         "slPrice": 0.7561,
         "tp1Price": 0.7906,
         "tp2Price": 0.806,
-        "roiPct": -0.18,
+        "roiPct": 0.14,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:36:24.655254+00:00",
         "rationale": "AVATAR [Quad Synthesis]: Sovereign confluence pada XRPUSDT."
@@ -55589,11 +55589,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 1425.85,
-        "currentPrice": 1432.45,
+        "currentPrice": 1430.24,
         "slPrice": 1404.46,
         "tp1Price": 1468.63,
         "tp2Price": 1497.14,
-        "roiPct": 0.46,
+        "roiPct": 0.31,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:37:24.718541+00:00",
         "rationale": "FIRE [Momentum]: Volatility surge (+6.80%) breakout pada ETHUSDT."
@@ -55605,11 +55605,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 1425.85,
-        "currentPrice": 1432.45,
+        "currentPrice": 1430.24,
         "slPrice": 1404.46,
         "tp1Price": 1468.63,
         "tp2Price": 1497.14,
-        "roiPct": 0.46,
+        "roiPct": 0.31,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:37:24.718858+00:00",
         "rationale": "TEMPEST [Triple Confluence]: Aligned multi-factor pada ETHUSDT."
@@ -55621,11 +55621,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 61.04,
-        "currentPrice": 60.54,
+        "currentPrice": 60.64,
         "slPrice": 60.12,
         "tp1Price": 62.87,
         "tp2Price": 64.09,
-        "roiPct": -0.82,
+        "roiPct": -0.66,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:37:24.719097+00:00",
         "rationale": "GEOTHERMAL [Vol Expansion]: Burst (+7.69%) pada SOLUSDT."
@@ -55637,11 +55637,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 454.13,
-        "currentPrice": 456.35,
+        "currentPrice": 457.29,
         "slPrice": 460.94,
         "tp1Price": 440.51,
         "tp2Price": 431.42,
-        "roiPct": -0.49,
+        "roiPct": -0.7,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:39:24.851357+00:00",
         "rationale": "OCEANIC [Channel Rev]: Channel extreme (75%) pada BNBUSDT."
@@ -55653,11 +55653,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 60.76,
-        "currentPrice": 60.54,
+        "currentPrice": 60.64,
         "slPrice": 59.85,
         "tp1Price": 62.58,
         "tp2Price": 63.8,
-        "roiPct": -0.36,
+        "roiPct": -0.2,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:39:24.851599+00:00",
         "rationale": "AVATAR [Quad Synthesis]: Sovereign confluence pada SOLUSDT."
@@ -55669,11 +55669,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 60.76,
-        "currentPrice": 60.54,
+        "currentPrice": 60.64,
         "slPrice": 59.85,
         "tp1Price": 62.58,
         "tp2Price": 63.8,
-        "roiPct": -0.36,
+        "roiPct": -0.2,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:39:24.851841+00:00",
         "rationale": "CHAOS [Adaptive]: Dynamic sampling (+7.20%) pada SOLUSDT."
@@ -55685,11 +55685,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 60.55,
-        "currentPrice": 60.54,
+        "currentPrice": 60.64,
         "slPrice": 61.46,
         "tp1Price": 58.73,
         "tp2Price": 57.52,
-        "roiPct": 0.02,
+        "roiPct": -0.15,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T22:49:24.634003+00:00",
         "rationale": "MUD [Deep Value]: Accumulation at washed-out lows (+7.13%) pada SOLUSDT."
@@ -55701,11 +55701,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 459.46,
-        "currentPrice": 456.35,
+        "currentPrice": 457.29,
         "slPrice": 466.35,
         "tp1Price": 445.68,
         "tp2Price": 436.49,
-        "roiPct": 0.68,
+        "roiPct": 0.47,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:08:24.993469+00:00",
         "rationale": "WATER [SMC]: Liquidity sweep Premium (87%) pada BNBUSDT."
@@ -55717,11 +55717,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 459.46,
-        "currentPrice": 456.35,
+        "currentPrice": 457.29,
         "slPrice": 466.35,
         "tp1Price": 445.68,
         "tp2Price": 436.49,
-        "roiPct": 0.68,
+        "roiPct": 0.47,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:08:24.993677+00:00",
         "rationale": "STEAM [SMC-Tight]: Deep premium zone (87%) pada BNBUSDT."
@@ -55733,11 +55733,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 5.679,
-        "currentPrice": 5.657,
+        "currentPrice": 5.668,
         "slPrice": 5.7642,
         "tp1Price": 5.5086,
         "tp2Price": 5.3951,
-        "roiPct": 0.39,
+        "roiPct": 0.19,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:18:24.955705+00:00",
         "rationale": "CYCLONE [Asym Reversal]: Reversal eruption pada AVAXUSDT."
@@ -55749,11 +55749,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 0.0952,
-        "currentPrice": 0.0936,
+        "currentPrice": 0.094,
         "slPrice": 0.0945,
         "tp1Price": 0.0923,
         "tp2Price": 0.0904,
-        "roiPct": 1.68,
+        "roiPct": 1.26,
         "trailingStopActive": true,
         "openedAt": "2026-12-06T23:19:24.680198+00:00",
         "rationale": "STORM [Donchian-Fast]: Early breakout (32%) pada FETUSDT."
@@ -55797,11 +55797,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 46388.22,
-        "currentPrice": 46177.6,
+        "currentPrice": 46110.0,
         "slPrice": 47084.04,
         "tp1Price": 44996.57,
         "tp2Price": 44068.81,
-        "roiPct": 0.45,
+        "roiPct": 0.6,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:28:24.989295+00:00",
         "rationale": "EARTH [Mean Reversion]: Statistical support bounce (+8.82%) pada BTCUSDT."
@@ -55813,11 +55813,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 46388.22,
-        "currentPrice": 46177.6,
+        "currentPrice": 46110.0,
         "slPrice": 47084.04,
         "tp1Price": 44996.57,
         "tp2Price": 44068.81,
-        "roiPct": 0.45,
+        "roiPct": 0.6,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:28:24.989539+00:00",
         "rationale": "LAVA [Capitulation]: Panic sell absorption bounce pada BTCUSDT."
@@ -55829,11 +55829,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 0.0491,
-        "currentPrice": 0.04871,
+        "currentPrice": 0.04894,
         "slPrice": 0.0498,
         "tp1Price": 0.0476,
         "tp2Price": 0.0466,
-        "roiPct": 0.79,
+        "roiPct": 0.33,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:29:24.676553+00:00",
         "rationale": "WATER [SMC]: Liquidity sweep Premium (86%) pada DOGEUSDT."
@@ -55845,11 +55845,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 0.0491,
-        "currentPrice": 0.04871,
+        "currentPrice": 0.04894,
         "slPrice": 0.0498,
         "tp1Price": 0.0476,
         "tp2Price": 0.0466,
-        "roiPct": 0.79,
+        "roiPct": 0.33,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:29:24.676855+00:00",
         "rationale": "MUD [Deep Value]: Accumulation at washed-out lows (+11.74%) pada DOGEUSDT."
@@ -55861,11 +55861,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 0.0491,
-        "currentPrice": 0.04871,
+        "currentPrice": 0.04894,
         "slPrice": 0.0498,
         "tp1Price": 0.0476,
         "tp2Price": 0.0466,
-        "roiPct": 0.79,
+        "roiPct": 0.33,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:29:24.677066+00:00",
         "rationale": "CYCLONE [Asym Reversal]: Reversal eruption pada DOGEUSDT."
@@ -55877,11 +55877,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 0.1291,
-        "currentPrice": 0.1277,
+        "currentPrice": 0.1283,
         "slPrice": 0.131,
         "tp1Price": 0.1252,
         "tp2Price": 0.1226,
-        "roiPct": 1.08,
+        "roiPct": 0.62,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:47:24.623702+00:00",
         "rationale": "LAVA [Capitulation]: Panic sell absorption bounce pada ADAUSDT."
@@ -55893,11 +55893,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 5.686,
-        "currentPrice": 5.657,
+        "currentPrice": 5.668,
         "slPrice": 5.7713,
         "tp1Price": 5.5154,
         "tp2Price": 5.4017,
-        "roiPct": 0.51,
+        "roiPct": 0.32,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:49:25.288031+00:00",
         "rationale": "EARTH [Mean Reversion]: Statistical support bounce (+6.42%) pada AVAXUSDT."
@@ -55909,11 +55909,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 5.686,
-        "currentPrice": 5.657,
+        "currentPrice": 5.668,
         "slPrice": 5.7713,
         "tp1Price": 5.5154,
         "tp2Price": 5.4017,
-        "roiPct": 0.51,
+        "roiPct": 0.32,
         "trailingStopActive": false,
         "openedAt": "2026-12-06T23:49:25.288286+00:00",
         "rationale": "LAVA [Capitulation]: Panic sell absorption bounce pada AVAXUSDT."
@@ -55925,11 +55925,11 @@
         "market": "CRYPTO",
         "direction": "SHORT",
         "entryPrice": 2.84,
-        "currentPrice": 2.8096,
+        "currentPrice": 2.836,
         "slPrice": 2.8826,
         "tp1Price": 2.7548,
         "tp2Price": 2.698,
-        "roiPct": 1.07,
+        "roiPct": 0.14,
         "trailingStopActive": false,
         "openedAt": "2026-12-07T01:00:24.634780+00:00",
         "rationale": "STORM [Donchian-Fast]: Early breakout (22%) pada NEARUSDT."
@@ -55941,11 +55941,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 46075.01,
-        "currentPrice": 46177.6,
+        "currentPrice": 46110.0,
         "slPrice": 45383.88,
         "tp1Price": 47457.26,
         "tp2Price": 48378.76,
-        "roiPct": 0.22,
+        "roiPct": 0.08,
         "trailingStopActive": false,
         "openedAt": "2026-12-07T01:01:25.096551+00:00",
         "rationale": "FIRE [Momentum]: Volatility surge (+6.62%) breakout pada BTCUSDT."
@@ -55957,11 +55957,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 46075.01,
-        "currentPrice": 46177.6,
+        "currentPrice": 46110.0,
         "slPrice": 45383.88,
         "tp1Price": 47457.26,
         "tp2Price": 48378.76,
-        "roiPct": 0.22,
+        "roiPct": 0.08,
         "trailingStopActive": false,
         "openedAt": "2026-12-07T01:01:25.096790+00:00",
         "rationale": "LIGHTNING [Impulse]: Violent thrust (+6.62%) pada BTCUSDT."
@@ -55973,11 +55973,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 5.637,
-        "currentPrice": 5.657,
+        "currentPrice": 5.668,
         "slPrice": 5.5524,
         "tp1Price": 5.8061,
         "tp2Price": 5.9188,
-        "roiPct": 0.35,
+        "roiPct": 0.55,
         "trailingStopActive": false,
         "openedAt": "2026-12-07T01:01:25.097051+00:00",
         "rationale": "GEOTHERMAL [Vol Expansion]: Burst (+4.50%) pada AVAXUSDT."
@@ -55989,11 +55989,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 0.04878,
-        "currentPrice": 0.04871,
+        "currentPrice": 0.04894,
         "slPrice": 0.048,
         "tp1Price": 0.0502,
         "tp2Price": 0.0512,
-        "roiPct": -0.14,
+        "roiPct": 0.33,
         "trailingStopActive": false,
         "openedAt": "2026-12-07T01:01:25.097288+00:00",
         "rationale": "AVATAR [Quad Synthesis]: Sovereign confluence pada DOGEUSDT."
@@ -56005,11 +56005,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 0.128,
-        "currentPrice": 0.1277,
+        "currentPrice": 0.1283,
         "slPrice": 0.1261,
         "tp1Price": 0.1318,
         "tp2Price": 0.1344,
-        "roiPct": -0.23,
+        "roiPct": 0.23,
         "trailingStopActive": false,
         "openedAt": "2026-12-07T01:03:24.703352+00:00",
         "rationale": "TEMPEST [Triple Confluence]: Aligned multi-factor pada ADAUSDT."
@@ -56021,11 +56021,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 0.128,
-        "currentPrice": 0.1277,
+        "currentPrice": 0.1283,
         "slPrice": 0.1261,
         "tp1Price": 0.1318,
         "tp2Price": 0.1344,
-        "roiPct": -0.23,
+        "roiPct": 0.23,
         "trailingStopActive": false,
         "openedAt": "2026-12-07T01:03:24.703602+00:00",
         "rationale": "CHAOS [Adaptive]: Dynamic sampling (+4.24%) pada ADAUSDT."
@@ -56037,11 +56037,11 @@
         "market": "CRYPTO",
         "direction": "LONG",
         "entryPrice": 455.87,
-        "currentPrice": 456.35,
+        "currentPrice": 457.29,
         "slPrice": 449.03,
         "tp1Price": 469.55,
         "tp2Price": 478.66,
-        "roiPct": 0.11,
+        "roiPct": 0.31,
         "trailingStopActive": false,
         "openedAt": "2026-12-07T01:04:24.868957+00:00",
         "rationale": "AIR [Donchian]: Range breakout (76%) ekspansi tren pada BNBUSDT."
@@ -62450,7 +62450,7 @@
       }
     ],
     "session_id": 1790346473,
-    "last_evaluated": "2026-12-07T01:45:20.393501+00:00"
+    "last_evaluated": "2026-12-07T01:23:24.710451+00:00"
   },
   "geopolitical_threat": {
     "defcon_level": 3,
@@ -62468,12 +62468,12 @@
     "latency_ms": 30247,
     "evaluated_at": "2026-12-07T01:45:05.401453+00:00"
   },
-  "mode": "hourly_crypto_macro",
+  "mode": "us_stocks",
   "section_timestamps": {
     "idx": "2026-10-05T07:43:06.242975+00:00",
     "crypto": "2026-12-07T01:45:20.407549+00:00",
     "macro": "2026-12-07T01:45:20.407551+00:00",
     "trade_plans": "2026-10-05T07:43:06.242975+00:00"
   },
-  "execution_duration_sec": 229.16
+  "execution_duration_sec": 2.0
 }
